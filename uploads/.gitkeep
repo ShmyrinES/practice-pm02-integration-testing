@@ -1,0 +1,5 @@
+database.sqlite
+*.log
+.DS_Store
+uploads/*
+!uploads/.gitkeep
